@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ricky Gole | ML Evaluation &amp; Robustness</title>
-<meta name="description" content="I find the failure modes ML systems hide after deployment. Clinical NLP, LLM evaluation, dialect robustness. Graduating December 2026, available full-time January 2027.">
+<meta name="description" content="I find the failure modes ML systems hide after deployment. Clinical NLP, LLM evaluation, dialect robustness. M.S. December 2026, available full-time January 2027.">
 <meta name="author" content="Ricky Gole">
 <link rel="canonical" href="https://rickygole.github.io/portfolio/">
 
@@ -23,7 +23,7 @@
   "name": "Ricky Gole",
   "email": "rickygole32@gmail.com",
   "url": "https://rickygole.github.io/portfolio/",
-  "jobTitle": "Graduate Researcher, Machine Learning Evaluation",
+  "jobTitle": "Machine Learning Engineer and Researcher",
   "affiliation": { "@type": "CollegeOrUniversity", "name": "Morgan State University" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Caldwell University" },
   "sameAs": [
@@ -81,6 +81,8 @@ h2{
 }
 .sub{color:var(--fg-3); font-size:.9rem; margin:0 0 26px; max-width:62ch}
 
+.bring{list-style:none; margin:0 0 24px; padding:0; display:grid; gap:8px; max-width:68ch; color:var(--fg-2); font-size:.95rem}
+.bring strong{color:var(--fg); font-weight:600}
 /* photos */
 .hero-top{display:flex; align-items:center; gap:20px; margin-bottom:18px}
 .hero-top .eyebrow{margin-bottom:0}
@@ -237,14 +239,21 @@ footer{
   </div>
   <h1>I find the failure modes ML systems hide after deployment.</h1>
   <p class="lede">
-    Graduate researcher in Advanced Computing at Morgan State (<strong>4.0 GPA</strong>),
-    working on evaluation and robustness of LLM and clinical ML systems. My work is about
-    the gap between benchmark accuracy and behavior under real distribution shift, and
-    about building the audits that close it. PyTorch, LLM fine-tuning, benchmark design.
+    M.S. in Advanced Computing at Morgan State (<strong>4.0 GPA</strong>), December 2026.
+    Six accepted papers, including first-author work at <strong>IEEE ICDM 2026</strong> and
+    <strong>IEEE Cloud Summit 2026</strong>, and three years of industry IT and security work.
+    I build and audit LLM and clinical ML systems, and I measure the gap between benchmark
+    accuracy and behavior under real distribution shift. Python, PyTorch, LLM evaluation, AWS.
   </p>
 
+  <ul class="bring">
+    <li><strong>Research with code.</strong> Six accepted papers. Public code for the ICDM, EDM and BIBM workshop papers.</li>
+    <li><strong>Production habits.</strong> Three years across TeamLogicIT, Caldwell University and Morgan State.</li>
+    <li><strong>Ships working systems.</strong> Live agent, data and web projects below. HopHacks Fall 2026, 3rd place.</li>
+  </ul>
+
   <div class="status">
-    <span class="pill go"><span class="dot"></span>Graduating December 2026 · available full-time January 2027</span>
+    <span class="pill go"><span class="dot"></span>M.S. December 2026 · available full-time January 2027</span>
     <span class="pill">Authorized to work in the US</span>
     <span class="pill">Remote or relocation</span>
   </div>
@@ -302,7 +311,7 @@ footer{
     </article>
 
     <article class="card">
-      <div class="tag">Fairness benchmark · under review, EMNLP</div>
+      <div class="tag">Fairness benchmark · under review</div>
       <h3>DART: dialect robustness in essay scoring</h3>
       <div class="stat">480 pairs</div>
       <div class="stat-cap">six U.S. English dialect families, plus 160 controls</div>
@@ -368,11 +377,6 @@ footer{
       <p>Custom ESP32-WROOM firmware for a quadruped robot. IK gaits, closed-loop sensing, LLM-driven behavior.</p>
       <span class="lang">C++</span>
     </div>
-    <div class="ship">
-      <h3><a href="https://github.com/rickygole/AItailoring" rel="noopener">AItailoring</a></h3>
-      <p>In-browser AI resume tailor and ATS optimizer powered by WebLLM. Runs entirely client side.</p>
-      <span class="lang">JavaScript</span>
-    </div>
   <div class="ship">
 <h3><a href="https://github.com/rickygole/necromancer" rel="noopener">necromancer</a></h3>
 <p>Differential verification workbench for legacy COBOL migration. A compiled COBOL program is the oracle, and every disagreement with the Python twin is shown field by field.</p>
@@ -387,6 +391,36 @@ footer{
 <h3><a href="https://github.com/rickygole/clinical-component-test" rel="noopener">clinical-component-test</a></h3>
 <p>Pre-release checks for clinical AI systems that combine components: ensemble agreement and the effect of each added data layer. Archived on Zenodo.</p>
 <span class="lang">Python</span>
+</div>
+<div class="ship">
+<h3><a href="https://github.com/rickygole/worldseed" rel="noopener">worldseed</a></h3>
+<p>Counterfactual decision engine: load a real place, change it, and search for the fix. Nemotron on Nebius Token Factory, 36,610-node road graph, deterministic two-stage search.</p>
+<span class="lang">TypeScript · <a href="https://worldseed-mu.vercel.app" rel="noopener">live demo</a></span>
+</div>
+<div class="ship">
+<h3><a href="https://github.com/rickygole/Quorum" rel="noopener">Quorum</a></h3>
+<p>Tracks the civic issues that touch your address across city council meetings. Built on the Strands Agents SDK and Amazon Bedrock AgentCore.</p>
+<span class="lang">Python · <a href="https://quorum-peach.vercel.app" rel="noopener">live demo</a></span>
+</div>
+<div class="ship">
+<h3><a href="https://github.com/rickygole/CareLoop" rel="noopener">CareLoop</a></h3>
+<p>Voice agent that calls patients at dose time and triages what they report. A deterministic emergency layer an LLM cannot override downward. HopHacks Fall 2026, 3rd place. Not a medical device.</p>
+<span class="lang">Python · <a href="https://careloop-woad.vercel.app" rel="noopener">live demo</a></span>
+</div>
+<div class="ship">
+<h3><a href="https://github.com/rickygole/Thermal-Last-Mile" rel="noopener">Thermal-Last-Mile</a></h3>
+<p>Ranks sidewalk segments on the walk to NRG Stadium by heat exposure averted. Offline Python pipeline, React and MapLibre front end.</p>
+<span class="lang">Python · <a href="https://web-eta-ecru-13.vercel.app" rel="noopener">live demo</a></span>
+</div>
+<div class="ship">
+<h3><a href="https://github.com/rickygole/paycurb" rel="noopener">paycurb</a></h3>
+<p>Payment firewall between an AI shopping agent and PayPal: policy engine, human approvals, audit log. Sandbox only.</p>
+<span class="lang">TypeScript</span>
+</div>
+<div class="ship">
+<h3><a href="https://github.com/rickygole/LedgerLine" rel="noopener">LedgerLine</a></h3>
+<p>Initiative reporting for NYC Council Finance: organizations file reports, Finance reviews, flags and exports. Not an official NYC system; all data is seeded.</p>
+<span class="lang">TypeScript · <a href="https://ledgerline-eosin.vercel.app" rel="noopener">live demo</a></span>
 </div>
 </div>
 </section>
@@ -404,7 +438,7 @@ footer{
     <div class="pub">
       <span class="venue">ACM L@S 2026</span>
       <p class="title">Prescriptive Persistence: Quantifying the Breakdown in Human-AI Pedagogical Co-Regulation in ELL Writing Feedback
-      <span class="note">Gole, R., et al. First author</span></p>
+      <span class="note">Leonard, Gole, R., Dacon, J. Second author · <a href="https://doi.org/10.1145/3774398.3811611" rel="noopener">DOI</a></span></p>
     </div>
     <div class="pub">
       <span class="venue">EDM 2026</span>
@@ -560,7 +594,7 @@ footer{
 
 <section id="experience">
   <h2>Production systems and reliability</h2>
-  <p class="sub">Four years keeping other people's systems up, before and alongside the research.</p>
+  <p class="sub">Three years keeping other people's systems up, before and alongside the research.</p>
 
   <div class="exp">
     <span class="when">2022</span>
@@ -591,7 +625,7 @@ footer{
     <span class="when">2025 to Dec 2026</span>
     <div>
       <h3>M.S. Advanced Computing, Morgan State University</h3>
-      <p>GPA 4.0/4.0. Graduate researcher. Deep cloud learning, cybersecurity, data science, network security, artificial intelligence.</p>
+      <p>GPA 4.0/4.0. Graduate researcher. Cloud computing, cybersecurity, data science, network security, artificial intelligence.</p>
     </div>
   </div>
   <div class="exp">
