@@ -81,6 +81,18 @@ h2{
 }
 .sub{color:var(--fg-3); font-size:.9rem; margin:0 0 26px; max-width:62ch}
 
+/* photos */
+.hero-top{display:flex; align-items:center; gap:20px; margin-bottom:18px}
+.hero-top .eyebrow{margin-bottom:0}
+.avatar{width:84px; height:84px; border-radius:50%; object-fit:cover; object-position:50% 25%; border:2px solid var(--line-2); flex:none}
+.gallery{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:26px}
+.gallery.three{grid-template-columns:repeat(3,1fr)}
+.gallery figure{margin:0}
+.gallery img{width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:10px; border:1px solid var(--line); display:block}
+.gallery figcaption{font-size:.82rem; color:var(--fg-3); margin-top:6px}
+.gallery-title{font-size:1rem; margin:34px 0 0}
+@media(max-width:620px){ .gallery,.gallery.three{grid-template-columns:1fr} }
+
 /* hero */
 .hero{padding:68px 0 52px}
 .eyebrow{font-family:var(--mono); font-size:.8rem; color:var(--fg-3); margin-bottom:16px}
@@ -219,7 +231,10 @@ footer{
 <div class="wrap">
 
 <header class="hero" id="top">
-  <div class="eyebrow">Ricky Gole · Baltimore, MD</div>
+  <div class="hero-top">
+    <img class="avatar" src="assets/img/profile.jpg" alt="Portrait of Ricky Gole" width="84" height="84">
+    <div class="eyebrow">Ricky Gole · Baltimore, MD</div>
+  </div>
   <h1>I find the failure modes ML systems hide after deployment.</h1>
   <p class="lede">
     Graduate researcher in Advanced Computing at Morgan State (<strong>4.0 GPA</strong>),
@@ -580,6 +595,18 @@ footer{
       <h3>B.S. Computer Information Systems and Financial Economics, Caldwell University</h3>
       <p>GPA 3.55/4.0. Software engineering, statistics, operational management, data disaster recovery.</p>
     </div>
+  </div>
+
+  <div class="gallery">
+    <figure><img src="assets/img/graduation-1.jpg" alt="Ricky Gole in master's graduation regalia outside a Morgan State University building" loading="lazy"><figcaption>Master's commencement, Morgan State University</figcaption></figure>
+    <figure><img src="assets/img/graduation-2.jpg" alt="Ricky Gole with a classmate in graduation gowns at the Morgan State University ceremony" loading="lazy"><figcaption>With a classmate at the ceremony</figcaption></figure>
+  </div>
+
+  <h3 class="gallery-title">IEEE BIBM 2026, Dallas</h3>
+  <div class="gallery three">
+    <figure><img src="assets/img/bibm-1.jpg" alt="Ricky Gole taking a selfie with two attendees at the BIBM 2026 Banquet and Award Ceremony" loading="lazy"><figcaption>Banquet and Award Ceremony</figcaption></figure>
+    <figure><img src="assets/img/bibm-2.jpg" alt="BIBM 2026 banquet hall with the 20 years of BIBM screen and a string quartet" loading="lazy"><figcaption>20 years of BIBM</figcaption></figure>
+    <figure><img src="assets/img/bibm-3.jpg" alt="Ricky Gole at the BIBM 2026 registration desk" loading="lazy"><figcaption>Registration</figcaption></figure>
   </div>
 </section>
 
